@@ -1,5 +1,3 @@
-# feedwriter documentation
-
 This library has two main classes:
 
 - `Feed`: contains only functions to create a rss feed and add elements
